@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Obrador El Indio · Pastelería argentina artesanal</title>
+<meta name="description" content="Tradición argentina, hecha con pasión. Medialunas, alfajores, empanadas y tartas. Haz tu pedido por WhatsApp, Glovo o paga online y recoge en el obrador.">
+<meta name="theme-color" content="#0f0f0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Obrador El Indio · Pastelería argentina">
+<meta property="og:description" content="Tradición argentina, hecha con pasión. Haz tu pedido online.">
+<meta property="og:image" content="/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/permanent-marker-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bolsa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.3c.3-.6.8-.6 1.1-.5l.7 1.6c.1.4-.4.8-.6 1.1.6 1.1 1.5 2 2.7 2.600.3-.2.700-.8 1.100-.7l1.500.8c.1.500-.1 1.200-.8 1.500-1 .5-2.500 0-4-1-1.400-1-2.700-2.400-3-3.700-.1-.6.1-1.200.3-1.700z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="2.6"/><circle cx="18.5" cy="17" r="2.6"/><path d="M5.5 17l3-6h5l2 6M8.5 11H6M13.500 11l-1-3.500h3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s7-6.200 7-11.500a7 7 0 1 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<div class="aviso-prov" id="aviso-prov" hidden><b>Web en construcción</b> · datos, precios y fotos provisionales · pagos online desactivados</div>
+
+<header class="cab">
+  <div class="cab__in">
+    <a class="cab__logo" href="#inicio" aria-label="Obrador El Indio, inicio"><img src="/img/logo-420.webp" alt="Obrador El Indio" width="144" height="58"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#pedidos">Pedidos</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+    </nav>
+    <button class="icobtn icobtn--rojo" id="btn-carrito" type="button" aria-label="Ver mi pedido">
+      <svg aria-hidden="true"><use href="#i-bolsa"/></svg><span class="badge" id="badge" hidden>0</span>
+    </button>
+    <button class="icobtn" id="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+  <nav class="menu-movil" id="menu-movil" aria-label="Menú móvil">
+    <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#pedidos">Pedidos</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<!-- INICIO -->
+<section class="portada" id="inicio">
+  <div class="wrap portada__grid">
+    <div>
+      <h1 class="sr-only">Obrador El Indio · pastelería argentina</h1>
+      <img class="portada__logo" src="/img/logo-1120.webp" srcset="/img/logo-420.webp 420w, /img/logo-1120.webp 1120w" sizes="(min-width:900px) 560px, 92vw" alt="Obrador El Indio" width="1120" height="452" fetchpriority="high">
+      <p class="lema" id="lema">Tradición argentina, <em>hecha con pasión</em></p>
+      <p class="portada__sub">Pastelería artesanal · Medialunas · Alfajores · Empanadas</p>
+      <div class="botones">
+        <a class="btn" href="#productos">Ver nuestros productos</a>
+        <a class="btn btn--blanco" href="#pedidos">Hacer mi pedido</a>
+      </div>
+    </div>
+    <div class="portada__foto"><div class="portada__brocha" aria-hidden="true"></div>
+    <figure class="polaroid" style="margin-bottom:0">
+      <img id="img-portada" src="/img/foto-pendiente-hero.webp" alt="Pastelería argentina del Obrador El Indio" width="1200" height="900">
+      <figcaption class="polaroid__pie"><span>Hecho a mano</span><span class="estrellita" aria-hidden="true"></span></figcaption>
+    </figure></div>
+  </div>
+</section>
+
+<div class="cinta-wrap" aria-hidden="true"><div class="cinta"><div class="cinta__pista" id="cinta"></div></div></div>
+
+<!-- PRODUCTOS -->
+<section class="sec" id="productos">
+  <div class="wrap">
+    <div class="cab-sec">
+      <h2 class="titulo">Nuestros productos</h2>
+      <p class="subtitulo">Elige lo que quieras, añádelo a tu pedido y recógelo recién hecho en el obrador.</p>
+    </div>
+    <nav class="chips" id="chips" aria-label="Categorías"></nav>
+    <div id="catalogo" aria-live="polite"><p>Cargando productos…</p></div>
+    <p class="nota-alergenos">¿Alergias o intolerancias? Consulta los alérgenos de cada producto en el obrador o por WhatsApp antes de pedir.</p>
+  </div>
+</section>
+
+<!-- PEDIDOS -->
+<section class="pedidos" id="pedidos">
+  <div class="wrap">
+    <h2 class="titulo">Haz tu pedido</h2>
+    <p class="subtitulo">Tres formas de pedir. Tú eliges la más cómoda.</p>
+    <div class="pasos" aria-label="Cómo funciona">
+      <div class="paso"><b>1</b> Elige tus productos</div>
+      <div class="paso"><b>2</b> Revisa tu pedido</div>
+      <div class="paso"><b>3</b> Paga y recoge</div>
+    </div>
+    <div class="vias">
+      <article class="via via--principal">
+        <svg class="ico" aria-hidden="true"><use href="#i-bolsa"/></svg>
+        <h3>Pedido web</h3>
+        <p>Selecciona productos y cantidades, revisa el resumen y paga de forma segura. Recoges en el obrador el día y la franja que elijas.</p>
+        <div class="metodos" aria-label="Métodos de pago"><span class="metodo">Bizum</span><span class="metodo">Visa</span><span class="metodo">Mastercard</span></div>
+        <div class="aviso-pago" id="aviso-pago" hidden></div>
+        <button class="btn btn--block" type="button" id="abrir-pedido">Ver mi pedido <span id="abrir-n"></span></button>
+      </article>
+      <article class="via">
+        <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        <h3>Por WhatsApp</h3>
+        <p>Escríbenos y te atendemos. Si ya has elegido productos, te enviamos tu pedido ya redactado.</p>
+        <a class="btn btn--negro btn--block" id="wa-pedidos" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </article>
+      <article class="via">
+        <svg class="ico" aria-hidden="true"><use href="#i-moto"/></svg>
+        <h3>Con Glovo</h3>
+        <p>¿Lo prefieres en casa? Pídelo a domicilio a través de Glovo.</p>
+        <a class="btn btn--negro btn--block" id="glovo-pedidos" href="#" target="_blank" rel="noopener">Pedir en Glovo</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="sec" id="ubicacion">
+  <div class="wrap ubic">
+    <div>
+      <h2 class="titulo">Ubicación</h2>
+      <div style="height:1.4rem"></div>
+      <div class="dato"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dónde estamos</strong><p id="direccion">—</p></div></div>
+      <div class="dato"><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong><p id="horario">—</p></div></div>
+      <a class="btn" id="como-llegar" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <div class="mapa"><iframe id="mapa" title="Mapa de Google Maps con la ubicación del obrador" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="about:blank"></iframe></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <h2 class="titulo">Contacto</h2>
+    <p class="subtitulo">Escríbenos por donde prefieras.</p>
+    <div class="tiles">
+      <a class="tile" id="t-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><div><b>WhatsApp</b><span id="t-wa-t"></span></div></a>
+      <a class="tile" id="t-ig" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg><div><b>Instagram</b><span id="t-ig-t"></span></div></a>
+      <a class="tile" id="t-gl" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-moto"/></svg><div><b>Glovo</b><span>Pedidos a domicilio</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie__grid">
+    <img class="pie__logo" src="/img/logo-blanco-920.webp" alt="Obrador El Indio" width="920" height="358" loading="lazy">
+    <div class="pie__estrellas" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav class="pie__nav" aria-label="Pie de página">
+      <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#pedidos">Pedidos</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+    </nav>
+    <hr>
+    <small>© <span id="anio"></span> Obrador El Indio · Tradición argentina, hecha con pasión<br><a href="/legal">Aviso legal, privacidad y condiciones de compra</a></small>
+  </div>
+</footer>
+
+<div class="barra" id="barra" hidden><button class="btn" id="barra-btn" type="button"><span>Ver mi pedido (<b id="barra-n">0</b>)</span><b id="barra-t"></b></button></div>
+
+<dialog class="cajon" id="cajon" aria-labelledby="cajon-t">
+  <div class="cajon__cab"><h2 id="cajon-t">Mi pedido</h2><button class="icobtn" type="button" id="cajon-x" aria-label="Cerrar"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button></div>
+  <div class="cajon__cuerpo" id="cajon-cuerpo"></div>
+</dialog>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

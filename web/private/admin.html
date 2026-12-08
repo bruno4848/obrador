@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Pedidos · Obrador El Indio</title>
+<link rel="icon" href="/img/favicon.svg">
+<style>
+body{font:16px/1.4 system-ui,sans-serif;margin:0;background:#fbf7ee;color:#0f0f0f}
+header{background:#0f0f0f;color:#fff;padding:14px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-bottom:4px solid #d4141c}
+header h1{font-size:20px;margin:0;flex:1}
+select,button{font:inherit;padding:8px 12px;border:2px solid #0f0f0f;background:#fff;border-radius:0}
+button{background:#d4141c;color:#fff;font-weight:700;cursor:pointer}
+main{padding:16px;max-width:1200px;margin:auto}
+.o{background:#fff;border:3px solid #0f0f0f;box-shadow:5px 5px 0 #d4141c;padding:14px;margin:0 0 18px}
+.o h2{margin:0 0 6px;font-size:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{font-size:13px;padding:2px 8px;border:2px solid #0f0f0f;font-weight:700}
+.pagado{background:#1c7c3a;color:#fff;border-color:#1c7c3a}.pendiente_pago{background:#fff;color:#a30f15;border-color:#a30f15}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+ul{margin:6px 0 0;padding-left:18px}.muted{color:#5d584f;font-size:14px}.warn{background:#d4141c;color:#fff;padding:2px 6px;font-size:12px;font-weight:700}
+</style></head><body>
+<header><h1>Pedidos web · Obrador El Indio</h1>
+<select id="f"><option value="pagado">Solo pagados</option><option value="">Todos</option><option value="pendiente_pago">Pendientes de pago</option></select>
+<button id="r">Actualizar</button><span id="n" class="muted" style="color:#ddd"></span></header>
+<main id="m">Cargando…</main>
+<script src="/admin.js"></script></body></html>

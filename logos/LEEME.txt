@@ -1,0 +1,6 @@
+LOGOTIPO OBRADOR EL INDIO - 4 propuestas (A clásico, B franja, C bloque, D reglas)
+- EL INDIO: fuente Danger Zone Warning (imagex), trazados exactos sin modificar.
+- OBRADOR: Arimo Bold (equivalente métrico de Arial), con espaciado ancho.
+- svg/: vectores. "-negro" para fondos claros, "-blanco" para fondos oscuros. Rojo #D4141C solo como acento.
+- png/: versiones con fondo transparente (1600 px de ancho).
+LICENCIA: Danger Zone Warning es gratis solo para uso personal; para uso comercial hay que contactar con el autor (imagex-fonts.com).

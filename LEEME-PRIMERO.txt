@@ -1,0 +1,4 @@
+1) Descomprime este zip en una carpeta, por ejemplo C:\Users\TU_USUARIO\obrador-el-indio
+2) Abre PowerShell en esa carpeta y ejecuta:
+   claude --dangerously-skip-permissions
+3) Pega el contenido de PROMPT-CLAUDE-CODE.md como primer mensaje.

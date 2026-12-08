@@ -1,0 +1,8 @@
+Aquí van las fotos reales de los productos (y la de portada).
+
+Forma recomendada: copia los originales en web/fotos-originales/ y ejecuta "npm run fotos".
+Las deja aquí ya reducidas (.webp, 40-150 KB). Después escribe la ruta en data/products.json:
+    "imagen": "/img/productos/medialuna.webp"
+
+Si las subes a mano: formato JPG o WebP, apaisadas (4:3), unos 1200 px de ancho y menos de 200 KB.
+Nombres sin espacios, acentos ni mayúsculas.

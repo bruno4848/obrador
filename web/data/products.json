@@ -1,0 +1,23 @@
+{
+  "_LEEME": "CATÁLOGO PROVISIONAL (nombres, descripciones y precios de ejemplo). Edita este archivo: precio en euros, 'imagen' = ruta de la foto (p. ej. /img/productos/medialuna.jpg; vacío = foto pendiente), 'disponible' = false para ocultar un producto. Los precios que se cobran son siempre los de este archivo (el servidor no se fía de lo que envíe el navegador).",
+  "categorias": [
+    { "id": "facturas", "nombre": "Facturas y medialunas" },
+    { "id": "alfajores", "nombre": "Alfajores" },
+    { "id": "tartas", "nombre": "Tartas y dulces" },
+    { "id": "salados", "nombre": "Empanadas y salados" }
+  ],
+  "productos": [
+    { "id": "medialuna-manteca", "categoria": "facturas", "nombre": "Medialuna de manteca", "descripcion": "Hojaldrada, dorada y brillante de almíbar. Descripción provisional.", "precio": 1.3, "imagen": "", "disponible": true },
+    { "id": "facturas-surtidas", "categoria": "facturas", "nombre": "Facturas surtidas (6 u.)", "descripcion": "Selección del día de facturas dulces. Descripción provisional.", "precio": 8.5, "imagen": "", "disponible": true },
+    { "id": "vigilante", "categoria": "facturas", "nombre": "Vigilante", "descripcion": "Hojaldre con queso y dulce de membrillo. Descripción provisional.", "precio": 2.4, "imagen": "", "disponible": true },
+    { "id": "alfajor-maicena", "categoria": "alfajores", "nombre": "Alfajor de maicena", "descripcion": "Dulce de leche y coco rallado. Descripción provisional.", "precio": 2.2, "imagen": "", "disponible": true },
+    { "id": "alfajor-chocolate", "categoria": "alfajores", "nombre": "Alfajor de chocolate", "descripcion": "Doble tapa bañado en chocolate. Descripción provisional.", "precio": 2.6, "imagen": "", "disponible": true },
+    { "id": "caja-alfajores", "categoria": "alfajores", "nombre": "Caja de alfajores surtidos (6 u.)", "descripcion": "Para regalar o compartir. Descripción provisional.", "precio": 13.5, "imagen": "", "disponible": true },
+    { "id": "pastafrola", "categoria": "tartas", "nombre": "Pastafrola de membrillo", "descripcion": "Masa quebradiza y relleno de membrillo. Descripción provisional.", "precio": 3.4, "imagen": "", "disponible": true },
+    { "id": "lemon-pie", "categoria": "tartas", "nombre": "Lemon pie", "descripcion": "Crema de limón y merengue tostado. Descripción provisional.", "precio": 3.9, "imagen": "", "disponible": true },
+    { "id": "budin", "categoria": "tartas", "nombre": "Budín de dulce de leche", "descripcion": "Esponjoso, para el mate de la tarde. Descripción provisional.", "precio": 6.5, "imagen": "", "disponible": true },
+    { "id": "empanada-carne", "categoria": "salados", "nombre": "Empanada de carne", "descripcion": "Carne cortada a cuchillo, cebolla y especias. Descripción provisional.", "precio": 2.4, "imagen": "", "disponible": true },
+    { "id": "empanada-jamon-queso", "categoria": "salados", "nombre": "Empanada de jamón y queso", "descripcion": "Clásica y fundente. Descripción provisional.", "precio": 2.2, "imagen": "", "disponible": true },
+    { "id": "sandwiches-miga", "categoria": "salados", "nombre": "Sándwiches de miga (6 u.)", "descripcion": "Pan de miga fino con jamón y queso. Descripción provisional.", "precio": 7.5, "imagen": "", "disponible": true }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "_LEEME": "DATOS PROVISIONALES. Sustituye todo lo marcado y cambia \"provisional\" a false cuando el catálogo, precios y datos sean los definitivos. Mientras sea true, los pagos online están BLOQUEADOS a propósito para no cobrar precios de prueba.",
+  "provisional": true,
+
+  "nombre": "Obrador El Indio",
+  "lema": "Tradición argentina, hecha con pasión",
+
+  "whatsapp": "34600000000",
+  "whatsappMostrar": "+34 600 00 00 00 (PROVISIONAL)",
+  "instagram": "obradorelindio",
+  "glovoUrl": "https://glovoapp.com/es/es/",
+
+  "direccion": "Calle Provisional 1, 28000 Madrid (DIRECCIÓN PROVISIONAL)",
+  "horario": [
+    "Martes a sábado: 9:00 – 14:00 y 17:00 – 20:30 (PROVISIONAL)",
+    "Domingo y lunes: cerrado (PROVISIONAL)"
+  ],
+
+  "imagenPortada": "",
+
+  "recogida": {
+    "diasMinimosAntelacion": 1,
+    "diasMaximos": 30,
+    "diasCerrados": [0, 1],
+    "franjas": ["10:00 – 12:00", "12:00 – 14:00", "17:00 – 19:00", "19:00 – 20:30"]
+  },
+
+  "empresa": {
+    "razonSocial": "[RAZÓN SOCIAL]",
+    "nif": "[NIF/CIF]",
+    "domicilio": "[DOMICILIO FISCAL]",
+    "email": "[EMAIL DE CONTACTO]"
+  }
+}
