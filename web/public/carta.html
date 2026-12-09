@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carta · Obrador El Indio</title>
+<meta name="description" content="Carta de Obrador El Indio: empanadas, milanesas, pizzas y alfajores argentinos hechos con pasión.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/permanent-marker-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/carta.css">
+</head>
+<body>
+
+<header class="cab">
+  <div class="cab__in">
+    <a class="cab__logo" href="/" aria-label="Obrador El Indio, volver al inicio"><img src="/img/logo-420.webp" alt="Obrador El Indio" width="144" height="58"></a>
+    <a class="carta-volver" href="/">← Inicio</a>
+  </div>
+</header>
+
+<main>
+  <section class="carta-cab">
+    <div class="wrap">
+      <h1 class="titulo">Nuestra carta</h1>
+      <p class="subtitulo">Cocina argentina hecha a mano. Elige y pide.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <nav class="chips carta-chips" id="chips" aria-label="Categorías de la carta"></nav>
+    <div id="carta" aria-live="polite"><p>Cargando la carta…</p></div>
+    <p class="nota-alergenos">¿Alergias o intolerancias? Consulta los alérgenos de cada producto en el obrador o por WhatsApp antes de pedir.</p>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie__grid">
+    <img class="pie__logo" src="/img/logo-blanco-920.webp" alt="Obrador El Indio" width="920" height="358" loading="lazy">
+    <hr>
+    <small>© <span id="anio"></span> Obrador El Indio · Tradición argentina, hecha con pasión<br><a href="/legal">Aviso legal, privacidad y condiciones de compra</a></small>
+  </div>
+</footer>
+
+<script src="/js/carta.js"></script>
+</body>
+</html>

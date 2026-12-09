@@ -109,6 +109,11 @@ app.get('/api/products', (req, res) => {
   const usadas = new Set(productos.map((p) => p.categoria));
   res.json({ categorias: c.categorias.filter((x) => usadas.has(x.id)), productos });
 });
+// Carta informativa (data/carta.json): solo se muestra; los pedidos usan products.json
+app.get('/api/carta', (req, res) => {
+  try { const { categorias, productos } = readJson('carta.json'); res.json({ categorias, productos }); }
+  catch { res.status(404).json({ error: 'Carta no disponible' }); }
+});
 
 // Crear pedido (precios SIEMPRE desde el catálogo del servidor)
 app.post('/api/orders', limit(15, 60000), (req, res) => {

@@ -1,0 +1,38 @@
+{
+  "_LEEME": "CARTA COMPLETA. Edita este archivo sin tocar código. 'precio' en euros con punto decimal (1.3 = 1,30 €); déjalo en null y no se muestra. 'nota' (opcional) sale bajo el título de la categoría. El orden de las listas es el orden en la web. 'id' único, sin espacios ni acentos, y no lo cambies después de publicar. Esta carta es solo informativa: los pedidos y cobros siguen usando data/products.json.",
+  "categorias": [
+    { "id": "empanadas", "nombre": "Empanadas" },
+    { "id": "milanesas", "nombre": "Milanesas", "nota": "Todas las milanesas vienen con patatas simples." },
+    { "id": "pizzas", "nombre": "Pizzas" },
+    { "id": "alfajores", "nombre": "Alfajores" }
+  ],
+  "productos": [
+    { "id": "empanada-carne-suave", "categoria": "empanadas", "nombre": "Carne suave", "descripcion": "Carne de res con huevo, aceitunas, cebolla y pimientos. Relleno tradicional de sabor suave.", "precio": null },
+    { "id": "empanada-carne-picante", "categoria": "empanadas", "nombre": "Carne picante", "descripcion": "El relleno clásico de carne, pero con un toque picante.", "precio": null },
+    { "id": "empanada-carne-cuchillo", "categoria": "empanadas", "nombre": "Carne cortada a cuchillo", "descripcion": "Carne cortada a mano en trozos, con cebolla, pimientos y comino. Más jugosa y de sabor más intenso.", "precio": null },
+    { "id": "empanada-vacio-provoleta", "categoria": "empanadas", "nombre": "Vacío, provoleta y chimichurri especial", "descripcion": "Vacío tierno con provoleta fundida y nuestro chimichurri especial.", "precio": null },
+    { "id": "empanada-pollo", "categoria": "empanadas", "nombre": "Pollo", "descripcion": "Pollo tierno y jugoso con cebolla y pimientos.", "precio": null },
+    { "id": "empanada-jamon-queso", "categoria": "empanadas", "nombre": "Jamón y queso", "descripcion": "El clásico de siempre, con jamón y queso fundido.", "precio": null },
+    { "id": "empanada-espinaca-queso", "categoria": "empanadas", "nombre": "Espinaca y queso", "descripcion": "Espinaca con queso cremoso. Opción vegetariana.", "precio": null },
+    { "id": "empanada-cebolla-cabra", "categoria": "empanadas", "nombre": "Cebolla y queso de cabra", "descripcion": "Cebolla dulce con queso de cabra. Opción vegetariana.", "precio": null },
+
+    { "id": "milanesa-simple", "categoria": "milanesas", "nombre": "Simple", "descripcion": "Milanesa crujiente, dorada y jugosa por dentro. La de toda la vida.", "precio": null },
+    { "id": "milanesa-a-caballo", "categoria": "milanesas", "nombre": "A caballo", "descripcion": "Milanesa coronada con un huevo frito, un clásico argentino.", "precio": null },
+    { "id": "milanesa-napolitana", "categoria": "milanesas", "nombre": "Napolitana", "descripcion": "Milanesa cubierta de salsa de tomate, jamón y queso gratinado.", "precio": null },
+    { "id": "milanesa-iberica", "categoria": "milanesas", "nombre": "Ibérica", "descripcion": "Milanesa con rúcula fresca y jamón salado.", "precio": null },
+    { "id": "milanesa-menorquina", "categoria": "milanesas", "nombre": "Menorquina", "descripcion": "Milanesa con sobrasada, queso fundido y un chorrito de miel. Mezcla lo dulce con lo salado.", "precio": null },
+
+    { "id": "pizza-margarita", "categoria": "pizzas", "nombre": "Margarita", "descripcion": "Salsa de tomate y mozzarella.", "precio": null },
+    { "id": "pizza-especial", "categoria": "pizzas", "nombre": "Especial", "descripcion": "Tomate, mozzarella, jamón y pimientos.", "precio": null },
+    { "id": "pizza-calabresa", "categoria": "pizzas", "nombre": "Calabresa", "descripcion": "Chorizo picante y cebolla.", "precio": null },
+    { "id": "pizza-4-quesos", "categoria": "pizzas", "nombre": "4 quesos", "descripcion": "Cuatro quesos fundidos, cremosa e intensa.", "precio": null },
+    { "id": "pizza-pepperoni", "categoria": "pizzas", "nombre": "Pepperoni", "descripcion": "Mozzarella fundida con rodajas de pepperoni ligeramente picante.", "precio": null },
+    { "id": "pizza-vacio-chimichurri", "categoria": "pizzas", "nombre": "Vacío y chimichurri", "descripcion": "Vacío tierno con nuestro chimichurri.", "precio": null },
+    { "id": "pizza-fugazzeta-rellena", "categoria": "pizzas", "nombre": "Fugazzeta rellena", "descripcion": "Pizza rellena de queso y cubierta de cebolla, muy generosa.", "precio": null },
+
+    { "id": "alfajor-maicena", "categoria": "alfajores", "nombre": "Maicena", "descripcion": "Tapas suaves de maicena con dulce de leche y coco rallado. Se deshacen en la boca.", "precio": null },
+    { "id": "alfajor-chocolate-blanco", "categoria": "alfajores", "nombre": "Chocolate blanco", "descripcion": "Alfajor con dulce de leche y cubierta de chocolate blanco, dulce y cremoso.", "precio": null },
+    { "id": "alfajor-chocolate-negro", "categoria": "alfajores", "nombre": "Chocolate negro", "descripcion": "Alfajor con dulce de leche y cubierta de chocolate negro, intenso y con un punto amargo.", "precio": null },
+    { "id": "alfajor-chocotorta", "categoria": "alfajores", "nombre": "Chocotorta", "descripcion": "Inspirado en el postre argentino, con galletas de chocolate y crema suave.", "precio": null }
+  ]
+}

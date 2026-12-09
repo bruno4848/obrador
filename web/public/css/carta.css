@@ -1,0 +1,30 @@
+/* Carta · móvil primero. Usa las variables y componentes de styles.css (negro, papel y rojo solo de acento) */
+.cab__in .carta-volver{font:700 1.15rem var(--cond);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:.5rem .2rem}
+.carta-volver:hover{color:var(--red)}
+.carta-cab{padding:1.6rem 0 .6rem}
+.carta-cab .subtitulo{margin-top:.2rem}
+
+.carta-chips{margin-bottom:.4rem}
+.carta-chips .chip{box-shadow:3px 3px 0 var(--ink)}
+
+.carta-cat{margin:0 0 2.2rem;scroll-margin-top:calc(var(--hdr) + 80px)}
+.carta-cat h2{font:400 clamp(2rem,8vw,2.8rem)/1 var(--marker);margin:1.4rem 0 .5rem;display:flex;align-items:center;gap:.6rem}
+.carta-cat h2::after{content:"";flex:1;height:6px;background:url(../img/pincelada-roja-2.svg) left center/100% 100% no-repeat;min-width:40px}
+.carta-nota{margin:0 0 .9rem;padding:.45rem .8rem;background:var(--ink);color:#fff;font:600 1.05rem/1.3 var(--cond);letter-spacing:.06em;text-transform:uppercase}
+
+.carta-lista{list-style:none;margin:0;padding:0;border:3px solid var(--ink);background:var(--white)}
+.carta-item{padding:1rem 1rem 1.1rem;border-bottom:2px dashed #bdb39d;display:grid;gap:.35rem}
+.carta-item:last-child{border-bottom:0}
+.carta-item__top{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem}
+.carta-item h3{font:700 1.45rem/1.1 var(--cond);letter-spacing:.03em;text-transform:uppercase;margin:0}
+.carta-item p{margin:0;color:var(--muted);font-size:1.02rem}
+.carta-precio{font:700 1.6rem/1 var(--cond);color:var(--red);white-space:nowrap}
+.carta-item__pie{display:flex;justify-content:flex-end;margin-top:.35rem}
+.carta-item .btn{min-width:130px}
+
+@media(min-width:700px){
+  .carta-item{grid-template-columns:1fr auto;align-items:center;column-gap:1.4rem}
+  .carta-item__txt{display:grid;gap:.3rem}
+  .carta-item__pie{margin:0}
+}
+@media(min-width:900px){.carta-volver{display:none}}
